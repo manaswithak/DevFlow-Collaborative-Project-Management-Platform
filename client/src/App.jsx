@@ -1,3 +1,4 @@
+import BoardPage from "./pages/BoardPage";
 import { Link, Route, Routes } from 'react-router-dom';
 
 function Home() {
@@ -15,5 +16,11 @@ function Home() {
 }
 
 export default function App() {
-  return <Routes><Route path="/" element={<Home />} /><Route path="*" element={<Home />} /></Routes>;
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/board" element={<BoardPage />} />
+      <Route path="*" element={<Home />} />
+    </Routes>
+  );
 }
